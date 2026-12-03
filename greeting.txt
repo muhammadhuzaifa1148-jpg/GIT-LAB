@@ -1,1 +1,2 @@
-Hello, Git! 
+<<<<<<< HEAD
+Hello, Git and GitHub!
